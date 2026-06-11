@@ -113,6 +113,11 @@ a {
 
 }
 
+.surmenu {
+  color: white;
+  text-align: center;
+}
+
 /* PANIER */
 #cartPanel {
   position: fixed;
