@@ -3,7 +3,7 @@ document.getElementById("contact-form").addEventListener("submit", function(e) {
 
     const email = document.getElementById("email").value.trim();
     const message = document.getElementById("message").value.trim();
-    const recipient = "ldcarpepro@gmail.com"; // Remplace par ton adresse mail
+    const recipient = "LDcarpeepro@gmail.com"; // Remplace par ton adresse mail
 
     if (!email || !message) {
       alert("Tous les champs sont obligatoires.");
