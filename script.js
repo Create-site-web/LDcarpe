@@ -56,7 +56,7 @@ let products = [
     description: "Accrochage par clip plomb",
     price: 1.00,
     image: "boutique plombs/Distance.jpg",
-    colors: ["Vert camo", "Sable foncé", "Sable claire", "Sable vert", "Noir", "Noir bleuté","Noir moucheté", "Pierre", "Vert herbié", "Marron"],
+    colors: ["Vert camo", "Sable foncé", "Sable claire", "Sable vert", "Noir", "Noir bleuté","Noir moucheté", "Pierre", "Vert herbié", "Marron","limité rouge","limité orange","limité jaune"],
     weights: ["40","50","60","70","80","90","100","110","120","130","140"],
        quantities: ["1", "2", "3", "4", "5", "6","7","8","9","10","11","12","13","14","15","20","25","30","35","40","45","50","55","60","65","70","75","80","85","90","95","100","110","120","130","140","150","160","170","180","190","200"],
     aspects: ["Lisse", "Ganuleux"]
@@ -296,10 +296,10 @@ let products = [
     aspects: []
   },
   {
-    name: "Sweet",
-    description: "🧥 SWEATS À CAPUCHE 🧥",
-    price: 24.90,
-    image: "vêtements/sweet.jpg",
+    name: "Mug",
+    description: "Votre MUG",
+    price: 9.90,
+    image: "boutique plombs/mug.jpg",
         colors:[],
     weights: [],
     quantities: ["1", "2", "3", "4", "5", "6","7","8","9","10","11","12","13","14","15","20","25","30","35","40","45","50","55","60","65","70","75","80","85","90","95","100","110","120","130","140","150","160","170","180","190","200"],
@@ -309,7 +309,17 @@ let products = [
     name: "T-SHIRTS",
     description: "👕 T-SHIRTS 👕",
     price: 14.90,
-    image: "vêtements/maillot.jpg",
+    image: "boutique plombs/t-shirt.jpg",
+        colors:[],
+    weights: [],
+    quantities: ["1", "2", "3", "4", "5", "6","7","8","9","10","11","12","13","14","15","20","25","30","35","40","45","50","55","60","65","70","75","80","85","90","95","100","110","120","130","140","150","160","170","180","190","200"],
+    aspects: []
+  },
+  {
+    name: "Chèque cadeau",
+    description: "Une idee cadeau? Votre chèque",
+    price: 0.00,
+    image: "boutique plombs/chèque cadeau.jpg",
         colors:[],
     weights: [],
     quantities: ["1", "2", "3", "4", "5", "6","7","8","9","10","11","12","13","14","15","20","25","30","35","40","45","50","55","60","65","70","75","80","85","90","95","100","110","120","130","140","150","160","170","180","190","200"],
