@@ -317,7 +317,7 @@ let products = [
   },
   {
     name: "Chèque cadeau",
-    description: "Une idee cadeau? Votre chèque",
+    description: "Une idee cadeau? Votre chèque, A modifier le montant depuis votre mail avant envoie",
     price: 0.00,
     image: "boutique plombs/chèque cadeau.jpg",
         colors:[],
